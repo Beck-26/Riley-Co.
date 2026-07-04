@@ -1,0 +1,36 @@
+const navToggle = document.querySelector('.nav-toggle');
+const siteNav = document.querySelector('.site-nav');
+const year = document.getElementById('year');
+const contactForm = document.getElementById('contactForm');
+const contactStatus = document.getElementById('contactStatus');
+
+if (year) year.textContent = new Date().getFullYear();
+
+if (navToggle && siteNav) {
+  navToggle.addEventListener('click', () => {
+    siteNav.classList.toggle('open');
+  });
+}
+
+if (contactForm) {
+  contactForm.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    contactStatus.textContent = 'Submitting...';
+
+    const data = Object.fromEntries(new FormData(contactForm).entries());
+
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      });
+
+      if (!response.ok) throw new Error('Request could not be saved.');
+      contactForm.reset();
+      contactStatus.textContent = 'Request saved. Riley & Co. can follow up from the backend leads file.';
+    } catch (error) {
+      contactStatus.textContent = 'Could not reach the backend. If you opened the file directly, run the Node server first.';
+    }
+  });
+}
