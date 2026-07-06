@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Riley & Co | Facilities Maintenance & Engineering</title>
+<meta name="description" content="Riley & Co provides industrial floor coatings, line marking, painting and facilities maintenance & engineering services.">
+
+<!-- Fonts: Oswald (headings), Inter (body text), IBM Plex Mono (labels & data) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- =========================================================
+     HEADER / NAVIGATION
+     To add/remove a nav link: copy an <a> line inside .main-nav
+========================================================= -->
+<header class="site-header" id="siteHeader">
+  <a href="#top" class="brand">
+    <img src="images/riley-logo.png" alt="Riley & Co logo">
+    <span class="brand-text">
+      <strong>Riley &amp; Co.</strong>
+      <span>Facilities Maintenance &amp; Engineering</span>
+    </span>
+  </a>
+
+  <nav class="main-nav" id="mainNav">
+    <a href="#services">Services</a>
+    <a href="#process">How We Work</a>
+    <a href="#work">Our Work</a>
+    <a href="#quote">Get a Quote</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+</header>
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+<section class="hero" id="top">
+  <svg class="hero-bg-marks" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <pattern id="blueprint-grid" width="60" height="60" patternUnits="userSpaceOnUse">
+        <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#ffffff" stroke-width="1"/>
+      </pattern>
+    </defs>
+    <rect width="1200" height="800" fill="url(#blueprint-grid)"/>
+  </svg>
+  <div class="hero-content">
+    <span class="eyebrow">Zambia &middot; Facilities Maintenance &amp; Engineering</span>
+    <h1>We keep industrial floors, sites &amp; facilities <em>running.</em></h1>
+    <p class="hero-sub">
+      Riley &amp; Co. supplies and applies industrial floor coatings, line marking,
+      protective painting and general facilities maintenance for warehouses,
+      construction sites and industrial operators &mdash; quoted clearly, delivered on schedule.
+    </p>
+    <div class="hero-actions">
+      <a href="#quote" class="btn btn-primary">Request a Quote</a>
+      <a href="#work" class="btn btn-outline">See Our Work</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="num">7&nbsp;DAYS</span>
+        <span class="label">Typical completion</span>
+      </div>
+      <div class="hero-stat">
+        <span class="num">1000m&sup2;+</span>
+        <span class="label">Floors coated per project</span>
+      </div>
+      <div class="hero-stat">
+        <span class="num">50%</span>
+        <span class="label">Deposit to start</span>
+      </div>
+      <div class="hero-stat">
+        <span class="num">100%</span>
+        <span class="label">Quoted before work begins</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Signature element: an animated painted stripe, echoing the
+       line-marking work itself. Purely decorative, safe to remove
+       by deleting this div if you ever want a plainer hero. -->
+  <div class="hero-stripe-track" aria-hidden="true">
+    <div class="stripe-fill"></div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SERVICES
+     To add a service: copy one .service-card block and edit
+     the number, title and description.
+========================================================= -->
+<section class="section" id="services">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="eyebrow">What We Do</span>
+      <h2>Services built for industrial sites</h2>
+      <p>From floor prep to final line marking, we supply materials, labour, equipment and supervision as one quoted job.</p>
+    </div>
+
+    <div class="services-grid reveal">
+      <div class="service-card">
+        <span class="num">01</span>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 15h18M9 3v18"/></svg>
+        <h3>Industrial Floor Coatings</h3>
+        <p>Epoxy and floor paint systems for warehouses and plants, including surface preparation, sealing and application.</p>
+      </div>
+
+      <div class="service-card">
+        <span class="num">02</span>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 17l6-10 4 6 3-4 3 8"/></svg>
+        <h3>Line Marking &amp; Signage</h3>
+        <p>Road, runway and warehouse line marking in reflective and safety-grade paints, including colour-coded bay marking.</p>
+      </div>
+
+      <div class="service-card">
+        <span class="num">03</span>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v4H4zM4 12h10v8H4zM17 12h3v8h-3z"/></svg>
+        <h3>Industrial &amp; Facility Painting</h3>
+        <p>Protective and decorative painting for buildings, structures and equipment, matched to the surface and environment.</p>
+      </div>
+
+      <div class="service-card">
+        <span class="num">04</span>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l3 6 6 1-4.5 4.5L18 20l-6-3-6 3 1.5-6.5L3 9l6-1z"/></svg>
+        <h3>Facilities Maintenance</h3>
+        <p>Ongoing upkeep and repair for facility owners who need a dependable contractor for recurring maintenance work.</p>
+      </div>
+
+      <div class="service-card">
+        <span class="num">05</span>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+        <h3>Engineering &amp; Site Support</h3>
+        <p>Site assessment, material specification and supervision, so your project is engineered right the first time.</p>
+      </div>
+
+      <div class="service-card">
+        <span class="num">06</span>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h4l2-7 4 14 2-7h6"/></svg>
+        <h3>Supply of Materials &amp; Labour</h3>
+        <p>One quoted price covers paint, sealers, tools and the crew &mdash; no separate materials invoice to manage.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stripe-divider" aria-hidden="true"></div>
+
+<!-- =========================================================
+     PROCESS
+========================================================= -->
+<section class="section bg-navy" id="process">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="eyebrow" style="color:var(--safety-yellow)">How We Work</span>
+      <h2>Four steps, one clear quote</h2>
+      <p style="color:#b9c4d1">Every job follows the same process, whether it's 50m&sup2; of line marking or a full warehouse floor.</p>
+    </div>
+
+    <div class="process-list reveal">
+      <div class="process-step">
+        <span class="step-index">01</span>
+        <h3>Site Visit &amp; Assessment</h3>
+        <p>We measure the area, check surface condition and confirm exactly what the job needs.</p>
+      </div>
+      <div class="process-step">
+        <span class="step-index">02</span>
+        <h3>Written Quotation</h3>
+        <p>A itemised quote covering materials, labour and timeline &mdash; valid for 30 days, no surprises.</p>
+      </div>
+      <div class="process-step">
+        <span class="step-index">03</span>
+        <h3>Preparation &amp; Application</h3>
+        <p>Our crew preps the surface, applies coatings or marking, and supervises the work on site.</p>
+      </div>
+      <div class="process-step">
+        <span class="step-index">04</span>
+        <h3>Handover &amp; Sign-off</h3>
+        <p>You inspect the finished work with us before final balance is due. Typical jobs complete in 7 working days.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     GALLERY / OUR WORK
+     ---------------------------------------------------------
+     EASIEST PART OF THE SITE TO UPDATE:
+     Find a block below that looks like this:
+
+        <div class="gallery-item">
+          <div class="img-placeholder"> ... </div>
+        </div>
+
+     Replace the <div class="img-placeholder">...</div> with:
+
+        <img src="images/your-photo.jpg" alt="Short description">
+
+     Keep photos roughly the same shape (4:3) for a tidy grid.
+     Drop your image files into the /images folder first.
+========================================================= -->
+<section class="section" id="work">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our Work</span>
+      <h2>Recent projects</h2>
+      <p>Swap these placeholders for your own before/after and site photos &mdash; see the comment in the code for how.</p>
+    </div>
+
+    <div class="gallery-grid reveal">
+      <div class="gallery-item">
+        <div class="img-placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg>
+          <span class="ph-label">Add project photo</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="img-placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg>
+          <span class="ph-label">Add project photo</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="img-placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg>
+          <span class="ph-label">Add project photo</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="img-placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg>
+          <span class="ph-label">Add project photo</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="img-placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg>
+          <span class="ph-label">Add project photo</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="img-placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg>
+          <span class="ph-label">Add project photo</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stripe-divider" aria-hidden="true"></div>
+
+<!-- =========================================================
+     QUOTE / CONTACT
+     ---------------------------------------------------------
+     NOTE: This form doesn't send anywhere yet — it's built and
+     ready for you to connect to your quotation backend/email
+     system once that's in place. For now it can be wired up
+     with a simple "mailto:" action, a form service (e.g. Formspree),
+     or your own backend endpoint.
+========================================================= -->
+<section class="section bg-concrete" id="quote">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="eyebrow">Get In Touch</span>
+      <h2>Request a quote</h2>
+      <p>Tell us about the job and we'll come back with a written quotation.</p>
+    </div>
+
+    <div class="quote-wrap reveal">
+      <form class="quote-form" id="quoteForm">
+        <div class="form-two-col">
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-row">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company">
+          </div>
+        </div>
+        <div class="form-two-col">
+          <div class="form-row">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="service">Service needed</label>
+          <select id="service" name="service">
+            <option>Industrial Floor Coatings</option>
+            <option>Line Marking &amp; Signage</option>
+            <option>Industrial &amp; Facility Painting</option>
+            <option>Facilities Maintenance</option>
+            <option>Engineering &amp; Site Support</option>
+            <option>Not sure / other</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="details">Job details</label>
+          <textarea id="details" name="details" rows="4" placeholder="Floor area, location, timeline..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Request</button>
+        <p class="form-note">Not yet connected to a backend — hook this form up to your quotation system or an email service when ready.</p>
+      </form>
+
+      <div class="contact-info">
+        <h3>Riley &amp; Co. Facilities Maintenance &amp; Engineering</h3>
+        <ul class="contact-list">
+          <li><span class="k">Phone</span><span>+260&nbsp;77&nbsp;773&nbsp;2777</span></li>
+          <li><span class="k">Email</span><span>info@rileyandco.co.zm</span></li>
+          <li><span class="k">Based in</span><span>Zambia &mdash; serving the region</span></li>
+          <li><span class="k">Hours</span><span>Mon&ndash;Fri, 08:00&ndash;17:00</span></li>
+        </ul>
+        <p style="color:var(--grey); font-size:0.9rem;">
+          Update the phone, email and address above directly in <code>index.html</code>
+          once you have your official business details finalised.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+<footer class="site-footer" id="contact">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="images/riley-logo.png" alt="Riley & Co logo">
+      <p>Facilities maintenance and engineering &mdash; industrial floors, line marking and site painting, quoted clearly and delivered on schedule.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Site</h4>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">How We Work</a></li>
+        <li><a href="#work">Our Work</a></li>
+        <li><a href="#quote">Get a Quote</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li>+260 77 773 2777</li>
+        <li>info@rileyandco.co.zm</li>
+        <li>Zambia</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; <span id="year"></span> Riley &amp; Co. Facilities Maintenance &amp; Engineering</span>
+    <span>Site built for easy in-house updates</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
